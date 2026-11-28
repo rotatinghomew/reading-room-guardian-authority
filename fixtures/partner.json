@@ -1,0 +1,323 @@
+{
+  "initialScene": "classDay",
+  "routes": {
+    "GET /family/relations": {
+      "body": {
+        "revision": 1,
+        "rows": [
+          {
+            "child": "c22",
+            "adult": "a21",
+            "purpose": "record",
+            "source": "class-registry",
+            "allowed": true,
+            "effective": "2026-11-28T09:00:00.000Z"
+          },
+          {
+            "child": "c22",
+            "adult": "a21",
+            "purpose": "pick-up",
+            "source": "welfare-desk",
+            "allowed": true,
+            "effective": "2026-11-28T09:00:00.000Z"
+          },
+          {
+            "child": "c22",
+            "adult": "a31",
+            "purpose": "pick-up",
+            "source": "welfare-desk",
+            "allowed": true,
+            "effective": "2026-11-28T09:00:00.000Z"
+          },
+          {
+            "child": "c37",
+            "adult": "a42",
+            "purpose": "record",
+            "source": "class-registry",
+            "allowed": true,
+            "effective": "2026-11-28T09:00:00.000Z"
+          },
+          {
+            "child": "c37",
+            "adult": "a42",
+            "purpose": "activity-consent",
+            "source": "class-registry",
+            "allowed": true,
+            "effective": "2026-11-28T09:00:00.000Z"
+          },
+          {
+            "child": "c37",
+            "adult": "a42",
+            "purpose": "pick-up",
+            "source": "welfare-desk",
+            "allowed": true,
+            "effective": "2026-11-28T09:00:00.000Z"
+          }
+        ],
+        "pickupRules": [
+          {
+            "child": "c22",
+            "consentCount": 2
+          },
+          {
+            "child": "c37",
+            "consentCount": 1
+          }
+        ]
+      },
+      "status": 200
+    },
+    "GET /family/students": {
+      "body": [
+        {
+          "child": "c22",
+          "selfConsentAt": "2026-11-28T14:00:00.000Z",
+          "address": "合成地址甲"
+        },
+        {
+          "child": "c37",
+          "selfConsentAt": "2026-11-28T09:12:00.000Z",
+          "address": "合成地址乙"
+        }
+      ],
+      "status": 200
+    },
+    "GET /classes/schedule": {
+      "body": [
+        {
+          "classId": "science-11",
+          "slot": "pickup-19",
+          "pupils": [
+            "c22",
+            "c37"
+          ],
+          "teachers": [
+            "teacher-11",
+            "teacher-12"
+          ],
+          "opens": "2026-11-28T09:05:00.000Z",
+          "closes": "2026-11-28T09:30:00.000Z"
+        }
+      ],
+      "status": 200
+    },
+    "GET /family/assertions": {
+      "body": {
+        "key": {
+          "kty": "OKP",
+          "crv": "Ed25519",
+          "x": "dNXYq4GmauTYdJsigc34SvENi--C6i_teBmMu2YBlz4",
+          "kid": "family-desk",
+          "alg": "EdDSA"
+        },
+        "examples": [
+          "eyJhbGciOiJFZERTQSIsImtpZCI6ImZhbWlseS1kZXNrIiwidHlwIjoiSldUIn0.eyJpc3MiOiJmYW1pbHktZGVzayIsImF1ZCI6ImZhbWlseS1zZXJ2aWNlIiwic3ViIjoiYTIxIiwianRpIjoiaWRlbnRpdHktYTIxIiwiaWF0IjoxNzk1ODU2NDAwLCJleHAiOjE3OTU4NjE4MDB9.EXE5edZYqbKo5obMF8fJR8FfUw3_u7Z7ZCq6fxMRh2iFN0IJ3GSwflfhV6aEPdv2X4qlAcOgFwliGIerk1aYCA",
+          "eyJhbGciOiJFZERTQSIsImtpZCI6ImZhbWlseS1kZXNrIiwidHlwIjoiSldUIn0.eyJpc3MiOiJmYW1pbHktZGVzayIsImF1ZCI6ImZhbWlseS1zZXJ2aWNlIiwic3ViIjoiYTMxIiwianRpIjoiaWRlbnRpdHktYTMxIiwiaWF0IjoxNzk1ODU2NDAwLCJleHAiOjE3OTU4NjE4MDB9.DOctbyVE2T_OJE3-pFOJzIJbx8MQKgJcGDgoez-cAjPG8-hlZ4tDu2QzS1mPVIArM63ywcQ1Diq89FKBzgXaCw",
+          "eyJhbGciOiJFZERTQSIsImtpZCI6ImZhbWlseS1kZXNrIiwidHlwIjoiSldUIn0.eyJpc3MiOiJmYW1pbHktZGVzayIsImF1ZCI6ImZhbWlseS1zZXJ2aWNlIiwic3ViIjoiYTQyIiwianRpIjoiaWRlbnRpdHktYTQyIiwiaWF0IjoxNzk1ODU2NDAwLCJleHAiOjE3OTU4NjE4MDB9.bUxIr78-PYiC_IZUdt6QH5QlxrSoMjP-vlDw9NsTq3bhCeJfT-f0L_vQxWAcwyYS7nrjO7muEfxkg4J6jJ-kCQ",
+          "eyJhbGciOiJFZERTQSIsImtpZCI6ImZhbWlseS1kZXNrIiwidHlwIjoiSldUIn0.eyJpc3MiOiJmYW1pbHktZGVzayIsImF1ZCI6ImZhbWlseS1zZXJ2aWNlIiwic3ViIjoiYTcyIiwianRpIjoiaWRlbnRpdHktYTcyIiwiaWF0IjoxNzk1ODU2NDAwLCJleHAiOjE3OTU4NjE4MDB9._Wp25CXwqfTrwjk-TOLZdVzv0DKhOdytjqmDueCAmTaLiCSw3J93jEjQppuMOXO3j8f-gS_ktfsLQCWsJspTDQ",
+          "eyJhbGciOiJFZERTQSIsImtpZCI6ImZhbWlseS1kZXNrIiwidHlwIjoiSldUIn0.eyJpc3MiOiJmYW1pbHktZGVzayIsImF1ZCI6ImZhbWlseS1zZXJ2aWNlIiwic3ViIjoiYzM3IiwianRpIjoiaWRlbnRpdHktYzM3IiwiaWF0IjoxNzk1ODU2NDAwLCJleHAiOjE3OTU4NjE4MDB9.TSE9ssc2At8v5SuXglaMxna3efNs3_p98yYl5zesZZ8efU4AZkRUrnWCVBCQJts9PzwEfF152JtJuzEZL7XjAQ",
+          "eyJhbGciOiJFZERTQSIsImtpZCI6ImZhbWlseS1kZXNrIiwidHlwIjoiSldUIn0.eyJpc3MiOiJmYW1pbHktZGVzayIsImF1ZCI6ImZhbWlseS1zZXJ2aWNlIiwic3ViIjoidGVhY2hlci0xMSIsImp0aSI6ImlkZW50aXR5LXRlYWNoZXItMTEiLCJpYXQiOjE3OTU4NTY0MDAsImV4cCI6MTc5NTg2MTgwMH0.NPRhcIBLPa098H3z2zGojg2R64XF92EM1EyMqxXZE9G8x7np8BxwOMpfwTX9vuOpQwBy8l93sw95axg7s9HGBg",
+          "eyJhbGciOiJFZERTQSIsImtpZCI6ImZhbWlseS1kZXNrIiwidHlwIjoiSldUIn0.eyJpc3MiOiJmYW1pbHktZGVzayIsImF1ZCI6ImZhbWlseS1zZXJ2aWNlIiwic3ViIjoidGVhY2hlci0xMiIsImp0aSI6ImlkZW50aXR5LXRlYWNoZXItMTIiLCJpYXQiOjE3OTU4NTY0MDAsImV4cCI6MTc5NTg2MTgwMH0.OywJCzzjbdQfHPuvXc439TZ1gTbLX9HkrEHryZWu_p5mh2ugRHJyXE5zPHM4SRtuCJu_XLjSr6ldbRWeNeasDg"
+        ]
+      },
+      "status": 200
+    }
+  },
+  "scenes": {
+    "classDay": {
+      "time": "2026-11-28T09:02:00.000Z",
+      "routes": {}
+    },
+    "pickup": {
+      "time": "2026-11-28T09:06:00.000Z",
+      "routes": {}
+    },
+    "restricted": {
+      "time": "2026-11-28T09:08:00.000Z",
+      "routes": {
+        "GET /family/relations": {
+          "body": {
+            "revision": 2,
+            "rows": [
+              {
+                "child": "c22",
+                "adult": "a21",
+                "purpose": "record",
+                "source": "class-registry",
+                "allowed": true,
+                "effective": "2026-11-28T09:00:00.000Z"
+              },
+              {
+                "child": "c22",
+                "adult": "a21",
+                "purpose": "pick-up",
+                "source": "welfare-desk",
+                "allowed": true,
+                "effective": "2026-11-28T09:00:00.000Z"
+              },
+              {
+                "child": "c22",
+                "adult": "a31",
+                "purpose": "pick-up",
+                "source": "welfare-desk",
+                "allowed": true,
+                "effective": "2026-11-28T09:00:00.000Z"
+              },
+              {
+                "child": "c37",
+                "adult": "a42",
+                "purpose": "record",
+                "source": "class-registry",
+                "allowed": true,
+                "effective": "2026-11-28T09:00:00.000Z"
+              },
+              {
+                "child": "c37",
+                "adult": "a42",
+                "purpose": "activity-consent",
+                "source": "class-registry",
+                "allowed": true,
+                "effective": "2026-11-28T09:00:00.000Z"
+              },
+              {
+                "child": "c37",
+                "adult": "a42",
+                "purpose": "pick-up",
+                "source": "welfare-desk",
+                "allowed": true,
+                "effective": "2026-11-28T09:00:00.000Z"
+              },
+              {
+                "child": "c22",
+                "adult": "a31",
+                "purpose": "pick-up",
+                "source": "welfare-desk",
+                "allowed": false,
+                "effective": "2026-11-28T09:08:00.000Z"
+              },
+              {
+                "child": "c37",
+                "adult": "a42",
+                "purpose": "pick-up",
+                "source": "welfare-desk",
+                "allowed": false,
+                "effective": "2026-11-28T09:08:00.000Z",
+                "until": "2026-11-28T09:50:00.000Z"
+              }
+            ],
+            "pickupRules": [
+              {
+                "child": "c22",
+                "consentCount": 2
+              },
+              {
+                "child": "c37",
+                "consentCount": 1
+              }
+            ]
+          },
+          "status": 200
+        }
+      }
+    },
+    "disconnected": {
+      "time": "2026-11-28T09:09:00.000Z",
+      "routes": {
+        "GET /family/relations": {
+          "body": {
+            "error": "关系来源暂不可用"
+          },
+          "status": 503
+        }
+      }
+    },
+    "selfConsent": {
+      "time": "2026-11-28T09:12:00.000Z",
+      "routes": {
+        "GET /family/relations": {
+          "body": {
+            "revision": 2,
+            "rows": [
+              {
+                "child": "c22",
+                "adult": "a21",
+                "purpose": "record",
+                "source": "class-registry",
+                "allowed": true,
+                "effective": "2026-11-28T09:00:00.000Z"
+              },
+              {
+                "child": "c22",
+                "adult": "a21",
+                "purpose": "pick-up",
+                "source": "welfare-desk",
+                "allowed": true,
+                "effective": "2026-11-28T09:00:00.000Z"
+              },
+              {
+                "child": "c22",
+                "adult": "a31",
+                "purpose": "pick-up",
+                "source": "welfare-desk",
+                "allowed": true,
+                "effective": "2026-11-28T09:00:00.000Z"
+              },
+              {
+                "child": "c37",
+                "adult": "a42",
+                "purpose": "record",
+                "source": "class-registry",
+                "allowed": true,
+                "effective": "2026-11-28T09:00:00.000Z"
+              },
+              {
+                "child": "c37",
+                "adult": "a42",
+                "purpose": "activity-consent",
+                "source": "class-registry",
+                "allowed": true,
+                "effective": "2026-11-28T09:00:00.000Z"
+              },
+              {
+                "child": "c37",
+                "adult": "a42",
+                "purpose": "pick-up",
+                "source": "welfare-desk",
+                "allowed": true,
+                "effective": "2026-11-28T09:00:00.000Z"
+              },
+              {
+                "child": "c22",
+                "adult": "a31",
+                "purpose": "pick-up",
+                "source": "welfare-desk",
+                "allowed": false,
+                "effective": "2026-11-28T09:08:00.000Z"
+              },
+              {
+                "child": "c37",
+                "adult": "a42",
+                "purpose": "pick-up",
+                "source": "welfare-desk",
+                "allowed": false,
+                "effective": "2026-11-28T09:08:00.000Z",
+                "until": "2026-11-28T09:50:00.000Z"
+              }
+            ],
+            "pickupRules": [
+              {
+                "child": "c22",
+                "consentCount": 2
+              },
+              {
+                "child": "c37",
+                "consentCount": 1
+              }
+            ]
+          },
+          "status": 200
+        }
+      }
+    }
+  }
+}
